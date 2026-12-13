@@ -3,7 +3,7 @@
 <h3 align="center">Head and Neck Surgical Oncologist &middot; Physician&ndash;Scientist</h3>
 
 <p align="center">
-  Visiting Assistant Professor &middot; Department of Otolaryngology&ndash;Head and Neck Surgery<br />
+  Assistant Professor &middot; Department of Otolaryngology&ndash;Head and Neck Surgery<br />
   Surgeon Informaticist, UI Health &middot; Quality Director, Department of Otolaryngology&ndash;Head and Neck Surgery<br />
   University of Illinois College of Medicine &middot; UI Health, Chicago<br />
   Member, Artificial Intelligence (AI) and Emerging Technologies Service, American Head and Neck Society (2026&ndash;2029)
@@ -40,7 +40,7 @@ point-of-care vaccination in the otolaryngology clinic to prospective study of a
 Earlier, my PhD work mapped the GUCY2C gut&ndash;brain endocrine axis in appetite regulation and
 neuronal injury.
 
-<sub>24 peer-reviewed publications (12 first or co-first author) &middot; 2 book chapters, incl.
+<sub>25 peer-reviewed publications (12 first or co-first author) &middot; 2 book chapters, incl.
 <i>Cummings Otolaryngology</i> 8e &middot; ~$137K in awarded research funding, incl. an NIH F30</sub>
 
 ---
@@ -106,7 +106,7 @@ neuronal injury.
 <details>
   <summary><b>Physician&ndash;Scientist Training</b></summary>
   <ul>
-    <li><b>PhD in Neuroscience</b> (Thomas Jefferson University, 2018) in the laboratory of Scott Waldman, MD, PhD
+    <li><b>PhD in Neuroscience</b> (Thomas Jefferson University, 2020) in the laboratory of Scott Waldman, MD, PhD
         &mdash; mapped GUCY2C circuitry between the hypothalamus and midbrain and its role in appetite regulation
         and recovery from neuronal injury.</li>
     <li><b>NIH F30</b> (1F30DK103492-01A1), $90,408 &mdash; obesity and the GUCY2C gut&ndash;brain axis.
